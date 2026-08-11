@@ -1,3 +1,4 @@
 Vex production stacked projection E2E
 phase: post-deploy base
 date: 2026-08-11
+github-side-edit: should materialize as Vex patchset 2
